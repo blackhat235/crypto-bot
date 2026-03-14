@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "trades": 0,
+    "win_rate": 0.0,
+    "avg_pnl": 0.0,
+    "total_pnl": 0.0,
+    "max_drawdown": 0.0797085227407509
+  },
+  "records": [
+    {
+      "symbol": "SOLUSD",
+      "side": "buy",
+      "entry_time": "2026-03-14T12:11:29.021037+00:00",
+      "exit_time": "",
+      "entry_price": 88.62,
+      "exit_price": 0.0,
+      "size": 3,
+      "pnl": 0.0,
+      "status": "open"
+    },
+    {
+      "symbol": "BTCUSD",
+      "side": "buy",
+      "entry_time": "2026-03-14T12:12:03.740211+00:00",
+      "exit_time": "",
+      "entry_price": 70687.75541626,
+      "exit_price": 0.0,
+      "size": 1,
+      "pnl": 0.0,
+      "status": "open"
+    }
+  ],
+  "saved_at": "2026-03-14T12:19:05.935054+00:00"
+}

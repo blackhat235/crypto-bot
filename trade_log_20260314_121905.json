@@ -1,0 +1,40 @@
+[
+  {
+    "time": "2026-03-14T12:11:29.021102+00:00",
+    "symbol": "SOLUSD",
+    "side": "buy",
+    "price": 88.62,
+    "size": 3,
+    "sl": 86.4,
+    "tp": 93.05,
+    "conf": 0.217,
+    "mtf": "HTF 15m trend: NEUTRAL (\u221220% conf)",
+    "order_id": 2156205747,
+    "reasons": [
+      "EMA9 > EMA21",
+      "Price above BB mid (88.13)",
+      "SuperTrend: bullish",
+      "Above VWAP (86.72)",
+      "Price > EMA50 (87.70)",
+      "Price above Ichimoku cloud (87.36)"
+    ]
+  },
+  {
+    "time": "2026-03-14T12:12:03.740260+00:00",
+    "symbol": "BTCUSD",
+    "side": "buy",
+    "price": 70687.75541626,
+    "size": 1,
+    "sl": 69627.44,
+    "tp": 72808.39,
+    "conf": 0.271,
+    "mtf": "HTF 15m trend: BULL (aligned)",
+    "order_id": 2156205777,
+    "reasons": [
+      "RSI deeply oversold (27.2)",
+      "Price below lower BB (70687.76 < 70924.69)",
+      "SuperTrend: bullish",
+      "Williams %R oversold (-100.0)"
+    ]
+  }
+]
