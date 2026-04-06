@@ -13,8 +13,8 @@ pip install -r requirements.txt
 ### 2. Set your testnet API keys
 Edit `delta_trading_bot.py`:
 ```python
-#API_KEY    = "InYZLdk7XA4QmpLUEuSElsOqIcb841"
-#API_SECRET = "4qlC1jaoeWSadtS7SrnRMmQbWzkJKoCP3U1TtJGKFvjgFJImQJraiaAvF5X7"
+API_KEY    = ""
+API_SECRET = ""
 ```
 Get keys from: https://testnet.delta.exchange → Account → API Keys
 
